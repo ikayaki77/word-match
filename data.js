@@ -112,6 +112,20 @@ window.WORDS = [
     "boundary": false
   },
   {
+    "id": 200,
+    "word": "salsa",
+    "pos": "n.",
+    "cn": "辣番茄酱（常用于墨西哥食物）",
+    "type": "单词",
+    "unit": "U3",
+    "module": "P2",
+    "section": "V1",
+    "source": "U3 P2 V1",
+    "isPro": false,
+    "proCat": "",
+    "boundary": false
+  },
+  {
     "id": 9,
     "word": "Oceana",
     "pos": "n.",
@@ -191,6 +205,20 @@ window.WORDS = [
     "module": "P2",
     "section": "V1",
     "source": "U3 P2 V1",
+    "isPro": false,
+    "proCat": "",
+    "boundary": false
+  },
+  {
+    "id": 201,
+    "word": "power cord",
+    "pos": "n. phr.",
+    "cn": "电源线",
+    "type": "短语",
+    "unit": "U3",
+    "module": "P2",
+    "section": "V2",
+    "source": "U3 P2 V2",
     "isPro": false,
     "proCat": "",
     "boundary": false
@@ -2346,7 +2374,7 @@ window.LESSONS = [
     "module": "P2",
     "section": "V1",
     "kind": "video",
-    "count": 14
+    "count": 15
   },
   {
     "id": "U3_P2_V2",
@@ -2355,7 +2383,7 @@ window.LESSONS = [
     "module": "P2",
     "section": "V2",
     "kind": "video",
-    "count": 13
+    "count": 14
   },
   {
     "id": "U3_P2_V3",
@@ -2467,19 +2495,19 @@ window.LESSONS = [
   }
 ];
 window.META = {
-  "total": 167,
+  "total": 169,
   "units": [
     "U3",
     "U4",
     "U5"
   ],
   "types": {
-    "短语": 18,
-    "单词": 146,
+    "短语": 19,
+    "单词": 147,
     "缩写": 3
   },
   "pro": 38,
-  "nonpro": 129,
+  "nonpro": 131,
   "excludedP1PhraseScreenshots": 5,
   "excludedP1Phrases": 49,
   "v4Total": 216
