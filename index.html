@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>单词消消乐 · WORD MATCH</title>
+  <meta name="description" content="《学术英语视听说》Quiz 2：消消乐、单词辨析、拼写。">
+  <meta name="theme-color" content="#F7F2E6">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Crect width='8' height='8' fill='%23F7F2E6'/%3E%3Crect x='3' y='0' width='2' height='3' fill='%23F0A49B'/%3E%3Crect x='3' y='5' width='2' height='3' fill='%23F0A49B'/%3E%3Crect x='0' y='3' width='3' height='2' fill='%23F0A49B'/%3E%3Crect x='5' y='3' width='3' height='2' fill='%23F0A49B'/%3E%3Crect x='3' y='3' width='2' height='2' fill='%23F0A49B'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-practice">
+  <svg class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-spark" viewBox="0 0 8 8">
+      <rect x="3" y="0" width="2" height="3"/><rect x="3" y="5" width="2" height="3"/>
+      <rect x="0" y="3" width="3" height="2"/><rect x="5" y="3" width="3" height="2"/>
+      <rect x="3" y="3" width="2" height="2"/>
+    </symbol>
+    <symbol id="i-heart" viewBox="0 0 8 8">
+      <rect x="1" y="1" width="2" height="1"/><rect x="5" y="1" width="2" height="1"/>
+      <rect x="0" y="2" width="8" height="2"/><rect x="1" y="4" width="6" height="1"/>
+      <rect x="2" y="5" width="4" height="1"/><rect x="3" y="6" width="2" height="1"/>
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 8 8">
+      <rect x="3" y="0" width="2" height="2"/><rect x="0" y="2" width="8" height="1"/>
+      <rect x="1" y="3" width="6" height="1"/><rect x="2" y="4" width="4" height="2"/>
+      <rect x="1" y="6" width="2" height="1"/><rect x="5" y="6" width="2" height="1"/>
+      <rect x="0" y="7" width="2" height="1"/><rect x="6" y="7" width="2" height="1"/>
+    </symbol>
+    <symbol id="i-play" viewBox="0 0 8 8">
+      <rect x="2" y="1" width="1" height="6"/><rect x="3" y="2" width="1" height="4"/><rect x="4" y="3" width="1" height="2"/>
+    </symbol>
+    <symbol id="i-book" viewBox="0 0 8 8">
+      <rect x="0" y="1" width="4" height="1"/><rect x="4" y="1" width="4" height="1"/>
+      <rect x="0" y="2" width="3" height="5"/><rect x="5" y="2" width="3" height="5"/>
+      <rect x="3" y="2" width="2" height="4"/>
+    </symbol>
+    <symbol id="i-wrong" viewBox="0 0 8 8">
+      <rect x="3" y="0" width="2" height="1"/><rect x="2" y="1" width="4" height="1"/>
+      <rect x="3" y="2" width="2" height="3"/><rect x="3" y="6" width="2" height="2"/>
+    </symbol>
+    <symbol id="i-search" viewBox="0 0 8 8">
+      <rect x="1" y="0" width="4" height="1"/><rect x="0" y="1" width="1" height="4"/>
+      <rect x="5" y="1" width="1" height="3"/><rect x="1" y="5" width="4" height="1"/>
+      <rect x="5" y="4" width="2" height="2"/><rect x="6" y="5" width="2" height="2"/>
+    </symbol>
+    <symbol id="i-dice" viewBox="0 0 8 8">
+      <rect x="0" y="0" width="8" height="1"/><rect x="0" y="7" width="8" height="1"/>
+      <rect x="0" y="0" width="1" height="8"/><rect x="7" y="0" width="1" height="8"/>
+      <rect x="2" y="2" width="2" height="2"/><rect x="4" y="4" width="2" height="2"/>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 8 8">
+      <rect x="1" y="3" width="5" height="2"/><rect x="5" y="2" width="1" height="1"/>
+      <rect x="6" y="3" width="1" height="2"/><rect x="5" y="5" width="1" height="1"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 8 8">
+      <rect x="0" y="4" width="2" height="2"/><rect x="2" y="5" width="2" height="2"/>
+      <rect x="4" y="3" width="1" height="2"/><rect x="5" y="2" width="1" height="2"/>
+      <rect x="6" y="1" width="2" height="2"/>
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 8 8">
+      <rect x="2" y="0" width="4" height="1"/><rect x="1" y="1" width="1" height="1"/>
+      <rect x="6" y="1" width="1" height="1"/><rect x="0" y="2" width="1" height="4"/>
+      <rect x="7" y="2" width="1" height="4"/><rect x="1" y="6" width="1" height="1"/>
+      <rect x="6" y="6" width="1" height="1"/><rect x="2" y="7" width="4" height="1"/>
+      <rect x="3" y="2" width="2" height="4"/>
+    </symbol>
+    <symbol id="i-trash" viewBox="0 0 8 8">
+      <rect x="2" y="1" width="4" height="1"/><rect x="1" y="2" width="6" height="1"/>
+      <rect x="2" y="3" width="4" height="4"/><rect x="3" y="4" width="1" height="2"/><rect x="5" y="4" width="1" height="2"/>
+    </symbol>
+    <symbol id="i-choice" viewBox="0 0 8 8">
+      <rect x="0" y="1" width="2" height="2"/><rect x="3" y="1" width="5" height="1"/><rect x="3" y="3" width="4" height="1"/>
+      <rect x="0" y="5" width="2" height="2"/><rect x="3" y="5" width="5" height="1"/><rect x="3" y="7" width="4" height="1"/>
+    </symbol>
+    <symbol id="i-pen" viewBox="0 0 8 8">
+      <rect x="5" y="0" width="2" height="1"/><rect x="4" y="1" width="2" height="2"/>
+      <rect x="3" y="2" width="2" height="2"/><rect x="2" y="4" width="2" height="2"/>
+      <rect x="1" y="5" width="2" height="2"/><rect x="0" y="6" width="2" height="2"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#" data-nav="practice" aria-label="回到练习首页">
+        <span class="brand-mark" aria-hidden="true"><svg class="icon"><use href="#i-spark"></use></svg></span>
+        <span class="brand-text">
+          <span class="brand-cn">单词消消乐</span>
+          <span class="brand-en">WORD MATCH</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="功能模块">
+        <button class="nav-btn is-active" type="button" data-nav="practice">
+          <svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg><span>练习</span>
+        </button>
+        <button class="nav-btn" type="button" data-nav="words">
+          <svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg><span>单词表</span>
+        </button>
+        <button class="nav-btn" type="button" data-nav="wrong">
+          <svg class="icon" aria-hidden="true"><use href="#i-wrong"></use></svg><span>错题本</span><span class="nav-badge" id="wrongBadge">0</span>
+        </button>
+        <button class="nav-btn" type="button" data-nav="favorites">
+          <svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg><span>收藏本</span><span class="nav-badge" id="favBadge">0</span>
+        </button>
+      </nav>
+      <div class="header-chip" title="本轮范围：167 对">QUIZ 2 · 167</div>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <section class="view is-active" id="view-practice" aria-labelledby="practiceTitle">
+      <div id="practiceSetup">
+        <div class="hero panel">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="eyebrow-spark" aria-hidden="true"></span> ACADEMIC ENGLISH · QUIZ 2</div>
+            <h1 id="practiceTitle">单词练习</h1>
+            <p class="hero-lead">消消乐、单词辨析、拼写。</p>
+            <div class="hero-tags" aria-label="词条构成">
+              <span class="tag tag-coral">167 对</span>
+              <span class="tag tag-sky">146 单词</span>
+              <span class="tag">3 缩写</span>
+              <span class="tag tag-mint">18 短语</span>
+            </div>
+            <p class="scope-note">消消乐 167 条；辨析与拼写 113 个非专业单词。</p>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <span class="hero-star hero-star-a"><svg class="icon"><use href="#i-spark"></use></svg></span>
+            <span class="hero-star hero-star-b"><svg class="icon"><use href="#i-spark"></use></svg></span>
+            <div class="art-card art-card-en">
+              <span class="art-label">ENGLISH</span>
+              <span class="art-word">sustain</span>
+            </div>
+            <div class="art-link"></div>
+            <div class="art-card art-card-cn">
+              <span class="art-label">中文</span>
+              <span class="art-word art-cn">维持</span>
+            </div>
+            <span class="art-heart"><svg class="icon"><use href="#i-heart"></use></svg></span>
+          </div>
+        </div>
+
+        <div class="mode-switch activity-switch" role="tablist" aria-label="练习类型">
+          <button class="mode-btn activity-btn is-active" id="activityMatch" type="button" role="tab" aria-selected="true" aria-controls="modeSwitch" data-activity="match">
+            <span class="mode-btn-icon"><svg class="icon" aria-hidden="true"><use href="#i-dice"></use></svg></span>
+            <span class="mode-btn-text"><strong>消消乐</strong><small>MATCH</small></span>
+          </button>
+          <button class="mode-btn activity-btn" id="activityChoice" type="button" role="tab" aria-selected="false" aria-controls="choiceModeSwitch" data-activity="choice">
+            <span class="mode-btn-icon"><svg class="icon" aria-hidden="true"><use href="#i-choice"></use></svg></span>
+            <span class="mode-btn-text"><strong>单词辨析</strong><small>非专业词汇 · WORD CHOICE</small></span>
+          </button>
+          <button class="mode-btn activity-btn" id="activitySpell" type="button" role="tab" aria-selected="false" aria-controls="spellModeSwitch" data-activity="spell">
+            <span class="mode-btn-icon"><svg class="icon" aria-hidden="true"><use href="#i-pen"></use></svg></span>
+            <span class="mode-btn-text"><strong>拼写</strong><small>非专业词汇 · SPELLING</small></span>
+          </button>
+        </div>
+
+        <div class="mode-switch" id="modeSwitch" role="tablist" aria-label="消消乐模式">
+          <button class="mode-btn is-active" id="modeRandom" type="button" role="tab" aria-selected="true" aria-controls="randomPanel">
+            <span class="mode-btn-icon"><svg class="icon" aria-hidden="true"><use href="#i-dice"></use></svg></span>
+            <span class="mode-btn-text"><strong>随机混合</strong><small>RANDOM MIX</small></span>
+          </button>
+          <button class="mode-btn" id="modeLesson" type="button" role="tab" aria-selected="false" aria-controls="lessonPanel">
+            <span class="mode-btn-icon"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg></span>
+            <span class="mode-btn-text"><strong>按课时</strong><small>BY LESSON</small></span>
+          </button>
+        </div>
+
+        <div class="mode-panel panel" id="randomPanel" role="tabpanel" aria-labelledby="modeRandom">
+          <div class="random-copy">
+            <div class="eyebrow">RANDOM MIX</div>
+            <h2>随机混合</h2>
+            <p>从全部 167 对中随机抽取 25 对，分 5 轮，每轮 5 对。</p>
+            <div class="stat-row" aria-label="随机模式规则">
+              <div class="stat"><span class="stat-value">25</span><span class="stat-label">对 / 局</span></div>
+              <div class="stat"><span class="stat-value">5</span><span class="stat-label">轮 / 局</span></div>
+              <div class="stat"><span class="stat-value">5</span><span class="stat-label">对 / 轮</span></div>
+            </div>
+            <button class="btn btn-primary" id="startRandom" type="button">
+              <svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg>开始随机练习
+            </button>
+            <p class="micro-note">错词自动进入错题本，可星标收藏。</p>
+          </div>
+          <div class="random-art" aria-hidden="true">
+            <div class="dice dice-one">
+              <span class="pip on"></span><span></span><span></span>
+              <span></span><span class="pip on"></span><span></span>
+              <span></span><span></span><span class="pip on"></span>
+            </div>
+            <div class="dice dice-two">
+              <span class="pip on"></span><span></span><span class="pip on"></span>
+              <span></span><span class="pip on"></span><span></span>
+              <span class="pip on"></span><span></span><span class="pip on"></span>
+            </div>
+            <span class="random-spark"><svg class="icon"><use href="#i-spark"></use></svg></span>
+          </div>
+        </div>
+
+        <div class="mode-panel panel" id="lessonPanel" role="tabpanel" aria-labelledby="modeLesson" hidden>
+          <div class="lesson-head">
+            <div>
+              <div class="eyebrow">BY LESSON</div>
+              <h2>按课时练习</h2>
+              <p>选择 Recording / Video 或 P1 单词板块，全部条目按每轮 5 对依次出现。</p>
+            </div>
+            <div class="lesson-badge"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg><span>14 个课次</span></div>
+          </div>
+          <div class="lesson-grid" id="lessonGrid"></div>
+          <p class="scope-note lesson-note">U4 P1、U5 P1 的短语板块未纳入；“单词”板块保留。</p>
+        </div>
+
+        <div class="mode-switch" id="choiceModeSwitch" role="tablist" aria-label="单词辨析模式" hidden>
+          <button class="mode-btn is-active" id="choiceModeRandom" type="button" role="tab" aria-selected="true" aria-controls="choicePanel">
+            <span class="mode-btn-icon"><svg class="icon" aria-hidden="true"><use href="#i-dice"></use></svg></span>
+            <span class="mode-btn-text"><strong>随机混合</strong><small>RANDOM MIX</small></span>
+          </button>
+          <button class="mode-btn" id="choiceModeLesson" type="button" role="tab" aria-selected="false" aria-controls="choiceLessonPanel">
+            <span class="mode-btn-icon"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg></span>
+            <span class="mode-btn-text"><strong>按课时</strong><small>BY LESSON</small></span>
+          </button>
+        </div>
+
+        <div class="mode-panel panel challenge-panel" id="choicePanel" role="tabpanel" aria-labelledby="choiceModeRandom" hidden>
+          <div class="challenge-copy">
+            <div class="eyebrow">WORD CHOICE</div>
+            <h2>单词辨析 <span class="scope-chip">非专业词汇</span></h2>
+            <p>看中文和词性，从 4 个英文选项中选出正确的一项。</p>
+            <div class="stat-row" aria-label="辨析规则">
+              <div class="stat"><span class="stat-value">113</span><span class="stat-label">个非专业单词</span></div>
+              <div class="stat"><span class="stat-value">4</span><span class="stat-label">选项 / 题</span></div>
+              <div class="stat"><span class="stat-value">10</span><span class="stat-label">题 / 组</span></div>
+            </div>
+            <button class="btn btn-primary" id="startChoice" type="button">
+              <svg class="icon" aria-hidden="true"><use href="#i-choice"></use></svg>开始辨析
+            </button>
+            <p class="micro-note">答错自动进入错题本。</p>
+          </div>
+          <div class="choice-art" aria-hidden="true">
+            <div class="choice-art-card">
+              <span class="choice-art-q">?</span>
+              <span class="choice-art-label">A · B · C · D</span>
+            </div>
+            <span class="choice-art-chip chip-a">A</span>
+            <span class="choice-art-chip chip-b">B</span>
+            <span class="choice-art-chip chip-c">C</span>
+            <span class="choice-art-chip chip-d">D</span>
+          </div>
+        </div>
+
+        <div class="mode-panel panel" id="choiceLessonPanel" role="tabpanel" aria-labelledby="choiceModeLesson" hidden>
+          <div class="lesson-head">
+            <div>
+              <div class="eyebrow">BY LESSON · NON-PRO</div>
+              <h2>按课时辨析 <span class="scope-chip">非专业词汇</span></h2>
+              <p>选择课次，练该课次的全部非专业单词。</p>
+            </div>
+            <div class="lesson-badge"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg><span id="choiceLessonCount">14 个课次</span></div>
+          </div>
+          <div class="lesson-grid" id="choiceLessonGrid"></div>
+          <p class="scope-note lesson-note">范围：非专业词汇。</p>
+        </div>
+
+        <div class="mode-switch" id="spellModeSwitch" role="tablist" aria-label="拼写模式" hidden>
+          <button class="mode-btn is-active" id="spellModeRandom" type="button" role="tab" aria-selected="true" aria-controls="spellPanel">
+            <span class="mode-btn-icon"><svg class="icon" aria-hidden="true"><use href="#i-dice"></use></svg></span>
+            <span class="mode-btn-text"><strong>随机混合</strong><small>RANDOM MIX</small></span>
+          </button>
+          <button class="mode-btn" id="spellModeLesson" type="button" role="tab" aria-selected="false" aria-controls="spellLessonPanel">
+            <span class="mode-btn-icon"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg></span>
+            <span class="mode-btn-text"><strong>按课时</strong><small>BY LESSON</small></span>
+          </button>
+        </div>
+
+        <div class="mode-panel panel challenge-panel" id="spellPanel" role="tabpanel" aria-labelledby="spellModeRandom" hidden>
+          <div class="challenge-copy">
+            <div class="eyebrow">SPELLING</div>
+            <h2>拼写 <span class="scope-chip">非专业词汇</span></h2>
+            <p>看中文和词性，按字母数拼写；可用首字母提示。</p>
+            <div class="stat-row" aria-label="拼写规则">
+              <div class="stat"><span class="stat-value">113</span><span class="stat-label">个非专业单词</span></div>
+              <div class="stat"><span class="stat-value">10</span><span class="stat-label">词 / 组</span></div>
+              <div class="stat"><span class="stat-value">A</span><span class="stat-label">首字母提示</span></div>
+            </div>
+            <button class="btn btn-primary" id="startSpell" type="button">
+              <svg class="icon" aria-hidden="true"><use href="#i-pen"></use></svg>开始拼写
+            </button>
+            <p class="micro-note">答错自动进入错题本。</p>
+          </div>
+          <div class="spell-art" aria-hidden="true">
+            <div class="spell-art-tiles"><span>W</span><span>O</span><span>R</span><span>D</span></div>
+            <span class="spell-art-hint">A</span>
+          </div>
+        </div>
+
+        <div class="mode-panel panel" id="spellLessonPanel" role="tabpanel" aria-labelledby="spellModeLesson" hidden>
+          <div class="lesson-head">
+            <div>
+              <div class="eyebrow">BY LESSON · NON-PRO</div>
+              <h2>按课时拼写 <span class="scope-chip">非专业词汇</span></h2>
+              <p>选择课次，练该课次的全部非专业单词。</p>
+            </div>
+            <div class="lesson-badge"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg><span id="spellLessonCount">14 个课次</span></div>
+          </div>
+          <div class="lesson-grid" id="spellLessonGrid"></div>
+          <p class="scope-note lesson-note">范围：非专业词汇。</p>
+        </div>
+      </div>
+
+      <div class="panel game-panel" id="gamePanel" hidden>
+        <div class="game-top">
+          <div class="game-heading">
+            <div class="eyebrow"><span id="gameBadge">RANDOM</span> · <span id="gameSub">25 对 · 5 轮</span></div>
+            <h2 id="gameTitle">随机混合</h2>
+          </div>
+          <div class="game-round-wrap">
+            <div class="game-round" id="roundLabel">第 1 / 5 轮</div>
+            <button class="btn btn-ghost btn-small" id="exitGame" type="button">退出</button>
+          </div>
+        </div>
+
+        <div class="game-progress" aria-label="练习进度">
+          <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+          <div class="progress-meta">
+            <span id="progressLabel">已配对 0 / 25</span>
+            <span id="pairLabel">本轮 0 / 5 对</span>
+          </div>
+        </div>
+
+        <p class="instruction" id="gameInstruction"><span class="instruction-mark" aria-hidden="true">!</span><span id="gameInstructionText">先点左边英文，再点右边中文；配对成功后卡片会变暗。</span></p>
+
+        <div id="gameBoardArea">
+          <div class="board-columns" id="boardColumns">
+            <div class="board-column">
+              <div class="board-head"><span class="board-label">ENGLISH</span><span class="board-count" id="leftCount">5</span></div>
+              <div class="card-column" id="leftColumn"></div>
+            </div>
+            <div class="board-column board-column-right">
+              <div class="board-head"><span class="board-label board-label-cn">中文</span><span class="board-count" id="rightCount">5</span></div>
+              <div class="card-column" id="rightColumn"></div>
+            </div>
+          </div>
+          <div class="round-banner" id="roundBanner" hidden>
+            <div><span class="pixel-small">ROUND CLEAR</span><strong id="roundBannerText">本轮完成</strong></div>
+            <button class="btn btn-mint btn-small" id="roundNext" type="button">下一轮</button>
+          </div>
+        </div>
+
+        <div id="choiceArea" hidden>
+          <div class="challenge-prompt">
+            <div class="challenge-cn" id="choicePromptCn"></div>
+            <div class="challenge-pos" id="choicePromptPos"></div>
+          </div>
+          <div class="choice-grid" id="choiceOptions" role="group" aria-label="选项"></div>
+          <div class="challenge-footer">
+            <p class="challenge-feedback" id="choiceFeedback" aria-live="polite"></p>
+            <button class="btn btn-primary" id="choiceNext" type="button" hidden>下一题</button>
+          </div>
+        </div>
+
+        <div id="spellArea" hidden>
+          <div class="challenge-prompt">
+            <div class="challenge-cn" id="spellPromptCn"></div>
+            <div class="challenge-pos" id="spellPromptPos"></div>
+            <div class="challenge-meta" id="spellMeta"></div>
+          </div>
+          <div class="spell-row">
+            <div class="spell-inputs" id="spellInputs" aria-label="拼写输入"></div>
+            <button class="btn btn-mint btn-small spell-hint-btn" id="spellHint" type="button">首字母提示</button>
+          </div>
+          <div class="challenge-footer">
+            <p class="challenge-feedback" id="spellFeedback" aria-live="polite"></p>
+            <button class="btn btn-primary" id="spellNext" type="button" hidden>下一题</button>
+          </div>
+        </div>
+
+        <div class="result-panel" id="gameResult" hidden>
+          <div class="result-spark" aria-hidden="true">
+            <svg class="icon"><use href="#i-spark"></use></svg>
+            <svg class="icon"><use href="#i-star"></use></svg>
+            <svg class="icon"><use href="#i-heart"></use></svg>
+          </div>
+          <div class="pixel-title">CLEAR!</div>
+          <h2 id="resultTitle">全部配对完成</h2>
+          <p class="result-sub" id="resultSub"></p>
+          <div class="result-stats">
+            <div><span class="stat-value" id="statPairs">0</span><span class="stat-label" id="statPairsLabel">配对成功</span></div>
+            <div><span class="stat-value" id="statMistakes">0</span><span class="stat-label" id="statMistakesLabel">错误次数</span></div>
+            <div><span class="stat-value" id="statTime">0s</span><span class="stat-label" id="statTimeLabel">用时</span></div>
+            <div><span class="stat-value" id="statWrong">0</span><span class="stat-label" id="statWrongLabel">错题词</span></div>
+          </div>
+          <div class="result-actions">
+            <button class="btn btn-primary" id="resultPrimary" type="button">再来一组</button>
+            <button class="btn btn-ghost" id="resultSecondary" type="button">返回练习选择</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="view-words" aria-labelledby="wordsTitle">
+      <div class="view-head panel">
+        <div class="view-head-copy">
+          <div class="eyebrow">WORD BANK</div>
+          <h2 id="wordsTitle">单词表</h2>
+          <p>167 条 · 点击星标加入收藏本。</p>
+        </div>
+        <div class="view-head-art" aria-hidden="true"><svg class="icon"><use href="#i-book"></use></svg></div>
+      </div>
+      <div class="toolbar panel" role="search">
+        <label class="search-box" for="wordSearch">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+          <input id="wordSearch" type="search" placeholder="搜索英文或中文…" autocomplete="off">
+        </label>
+        <label class="select-box"><span>单元</span>
+          <select id="filterUnit">
+            <option value="all">全部</option><option value="U3">U3</option><option value="U4">U4</option><option value="U5">U5</option>
+          </select>
+        </label>
+        <label class="select-box"><span>类型</span>
+          <select id="filterType">
+            <option value="all">全部</option><option value="单词">单词</option><option value="缩写">缩写</option><option value="短语">短语</option>
+          </select>
+        </label>
+        <label class="select-box"><span>分类</span>
+          <select id="filterPro">
+            <option value="all">全部</option><option value="nonpro">非专业</option><option value="pro">专业</option>
+          </select>
+        </label>
+      </div>
+      <div class="list-meta"><span id="wordCount">显示 167 / 167 条</span><span class="list-meta-note">本地保存</span></div>
+      <div class="empty-state panel" id="wordEmpty" hidden>
+        <div class="empty-art" aria-hidden="true"><svg class="icon"><use href="#i-search"></use></svg></div>
+        <h3>没有找到匹配的词条</h3>
+        <p>换一个关键词或放宽筛选。</p>
+      </div>
+      <div class="word-list" id="wordList" aria-live="polite"></div>
+    </section>
+
+    <section class="view" id="view-wrong" aria-labelledby="wrongTitle">
+      <div class="view-head panel">
+        <div class="view-head-copy">
+          <div class="eyebrow">MISTAKE BOOK</div>
+          <h2 id="wrongTitle">错题本</h2>
+          <p>答错时自动记录。共 <strong id="wrongCount">0</strong> 条。</p>
+        </div>
+        <div class="view-head-actions">
+          <button class="btn btn-primary btn-small" id="wrongPractice" type="button"><svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg>错题重练</button>
+          <button class="btn btn-ghost btn-small" id="clearWrong" type="button">清空</button>
+        </div>
+      </div>
+      <div class="empty-state panel" id="wrongEmpty">
+        <div class="empty-art" aria-hidden="true"><svg class="icon"><use href="#i-wrong"></use></svg></div>
+        <h3>错题本还是空的</h3>
+        <p>答错后自动记录。</p>
+        <button class="btn btn-mint btn-small" type="button" data-nav="practice">去练习</button>
+      </div>
+      <div class="stack-list" id="wrongList" hidden></div>
+    </section>
+
+    <section class="view" id="view-favorites" aria-labelledby="favoriteTitle">
+      <div class="view-head panel">
+        <div class="view-head-copy">
+          <div class="eyebrow">FAVORITES</div>
+          <h2 id="favoriteTitle">收藏本</h2>
+          <p>在单词表中点星标收藏。共 <strong id="favoriteCount">0</strong> 条。</p>
+        </div>
+        <div class="view-head-actions">
+          <button class="btn btn-primary btn-small" id="favoritePractice" type="button"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg>收藏重练</button>
+          <button class="btn btn-ghost btn-small" id="clearFavorites" type="button">清空</button>
+        </div>
+      </div>
+      <div class="empty-state panel" id="favoriteEmpty">
+        <div class="empty-art" aria-hidden="true"><svg class="icon"><use href="#i-heart"></use></svg></div>
+        <h3>还没有收藏的词</h3>
+        <p>在单词表点星标即可收藏。</p>
+        <button class="btn btn-mint btn-small" type="button" data-nav="words">去单词表</button>
+      </div>
+      <div class="stack-list" id="favoriteList" hidden></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-brand">WORD MATCH · QUIZ 2</span>
+    <span>167 对 · 本地保存</span>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="expansion-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
